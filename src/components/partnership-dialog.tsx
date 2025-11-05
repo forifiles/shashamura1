@@ -1,7 +1,7 @@
 'use client';
 
-import { useEffect, useState } from 'react';
-import { useFormState, useFormStatus } from 'react-dom';
+import { useEffect, useState, useActionState } from 'react';
+import { useFormStatus } from 'react-dom';
 import { Button } from '@/components/ui/button';
 import {
   Dialog,
@@ -43,7 +43,7 @@ export function PartnershipDialog({ partnerType, trigger }: PartnershipDialogPro
   const { toast } = useToast();
 
   const initialState: InquiryState = { message: null, errors: {}, success: false };
-  const [state, dispatch] = useFormState(sendInquiry, initialState);
+  const [state, dispatch] = useActionState(sendInquiry, initialState);
 
   useEffect(() => {
     if (state.success) {
