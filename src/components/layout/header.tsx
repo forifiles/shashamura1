@@ -49,9 +49,6 @@ export default function Header() {
         </nav>
 
         <div className="hidden md:flex items-center gap-2">
-          <Button variant="ghost" asChild>
-            <Link href="/login">Log In</Link>
-          </Button>
           <Button asChild>
             <Link href="/signup">Partner with Us</Link>
           </Button>
@@ -89,9 +86,6 @@ export default function Header() {
                    <Link href="#" className="font-semibold text-lg" onClick={() => setSheetOpen(false)}>Contact</Link>
                 </nav>
                 <div className="mt-8 pt-6 border-t border-border flex flex-col gap-4">
-                  <Button variant="ghost" asChild>
-                    <Link href="/login" onClick={() => setSheetOpen(false)}>Log In</Link>
-                  </Button>
                   <Button asChild>
                     <Link href="/signup" onClick={() => setSheetOpen(false)}>Partner with Us</Link>
                   </Button>
