@@ -5,6 +5,66 @@
       "description": "A lush, green terraced farm field under a bright, clear sky.",
       "imageUrl": "https://images.unsplash.com/photo-1560493676-04071c5f467b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmYXJtJTIwZmllbGR8ZW58MHx8fHwxNzYyMzI2ODIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "farm field"
+    },
+    {
+      "id": "maize",
+      "description": "Maize",
+      "imageUrl": "https://images.unsplash.com/photo-1651667343378-4c5131206c5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYWl6ZSUyMGNvcm58ZW58MHx8fHwxNzYyMzMzNDg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "maize corn"
+    },
+    {
+      "id": "soybeans",
+      "description": "Soybeans",
+      "imageUrl": "https://images.unsplash.com/photo-1699378536943-77285f9f432e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzb3liZWFucyUyMGZpZWxkfGVufDB8fHx8MTc2MjMzMzQ4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soybeans field"
+    },
+    {
+      "id": "sesame-seeds",
+      "description": "Sesame Seeds",
+      "imageUrl": "https://images.unsplash.com/photo-1673208130769-ada3257a321a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzZXNhbWUlMjBzZWVkc3xlbnwwfHx8fDE3NjIyNjY0OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sesame seeds"
+    },
+    {
+      "id": "rice",
+      "description": "Rice",
+      "imageUrl": "https://images.unsplash.com/photo-1655432884529-1730575579d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyaWNlJTIwcGFkZHl8ZW58MHx8fHwxNzYyMjc2NDY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rice paddy"
+    },
+    {
+      "id": "sorghum",
+      "description": "Sorghum",
+      "imageUrl": "https://images.unsplash.com/photo-1714469914199-14ab69eae5f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb3JnaHVtJTIwZmllbGR8ZW58MHx8fHwxNzYyMzMzNDg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sorghum field"
+    },
+    {
+      "id": "millet",
+      "description": "Millet",
+      "imageUrl": "https://images.unsplash.com/photo-1761724360750-bfcedd1fefd4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtaWxsZXQlMjBmaWVsZHxlbnwwfHx8fDE3NjIzMzM0ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "millet field"
+    },
+    {
+      "id": "hibiscus",
+      "description": "Hibiscus",
+      "imageUrl": "https://images.unsplash.com/photo-1609718668518-cdad9531eed9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoaWJpc2N1cyUyMGZsb3dlcnxlbnwwfHx8fDE3NjIzMzM0ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hibiscus flower"
+    },
+    {
+      "id": "peppers",
+      "description": "Peppers",
+      "imageUrl": "https://images.unsplash.com/photo-1632657766516-815ad53096db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaGlsaSUyMHBlcHBlcnN8ZW58MHx8fHwxNzYyMzMzNDg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chili peppers"
+    },
+    {
+      "id": "tomatoes",
+      "description": "Tomatoes",
+      "imageUrl": "https://images.unsplash.com/photo-1683008952351-e527eff405c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmcmVzaCUyMHRvbWF0b2VzfGVufDB8fHx8MTc2MjMyNDg5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh tomatoes"
+    },
+    {
+      "id": "packaged-spices",
+      "description": "Packaged Spices",
+      "imageUrl": "https://images.unsplash.com/photo-1758745464235-ccb8c1253074?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhc3NvcnRlZCUyMHNwaWNlc3xlbnwwfHx8fDE3NjIzMzM0ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "assorted spices"
     }
   ]
 }
