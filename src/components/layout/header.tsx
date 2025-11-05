@@ -12,7 +12,7 @@ const navLinks = [
   { href: "/", label: "Home" },
   { href: "/farmers", label: "Farmers" },
   { href: "/buyers", label: "Buyers" },
-  { href: "#", label: "About Us" },
+  { href: "/about", label: "About Us" },
 ];
 
 export default function Header() {
