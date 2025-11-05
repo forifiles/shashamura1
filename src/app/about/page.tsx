@@ -8,8 +8,14 @@ import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 const teamMembers = PlaceHolderImages.filter(p => [
-    'team-member-1', 'team-member-2', 'team-member-3'
+    'team-member-toro', 'team-member-nanfa', 'team-member-fori'
 ].includes(p.id));
+
+const teamRoles: { [id: string]: string } = {
+    'team-member-toro': 'Founder',
+    'team-member-nanfa': 'Lead Agronomist',
+    'team-member-fori': 'Head of Operations'
+};
 
 
 const tripleWin = [
@@ -90,7 +96,7 @@ export default function AboutPage() {
                             </div>
                             <CardContent className="p-6">
                                 <h3 className="text-xl font-bold">{member.description}</h3>
-                                <p className="text-primary font-medium">Founder</p>
+                                <p className="text-primary font-medium">{teamRoles[member.id] || 'Team Member'}</p>
                                 <p className="text-muted-foreground mt-2 text-sm">A brief bio about the team member, their passion, and their role in the company.</p>
                             </CardContent>
                         </Card>

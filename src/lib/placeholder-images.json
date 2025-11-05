@@ -67,20 +67,20 @@
       "imageHint": "assorted spices"
     },
     {
-      "id": "team-member-1",
-      "description": "Jelani Adebayo",
+      "id": "team-member-toro",
+      "description": "Toro Akindele",
       "imageUrl": "https://images.unsplash.com/photo-1692197393247-c76e1bd8f29e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYWxlJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYyMjU4OTQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "male portrait"
     },
     {
-      "id": "team-member-2",
-      "description": "Chidinma Okoro",
+      "id": "team-member-nanfa",
+      "description": "Nanfa Binlam",
       "imageUrl": "https://images.unsplash.com/photo-1634149134165-6d679d80a800?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmZW1hbGUlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIyOTI0OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "female portrait"
     },
     {
-      "id": "team-member-3",
-      "description": "Babatunde Olumide",
+      "id": "team-member-fori",
+      "description": "Fori Joseph",
       "imageUrl": "https://images.unsplash.com/photo-1715423058726-ddea1ec51b66?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWxlJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYyMjU4OTQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "male portrait"
     }
