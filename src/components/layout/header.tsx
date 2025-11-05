@@ -2,9 +2,11 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Menu, Leaf } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { cn } from "@/lib/utils";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -15,6 +17,7 @@ const navLinks = [
 
 export default function Header() {
   const [isSheetOpen, setSheetOpen] = useState(false);
+  const pathname = usePathname();
 
   return (
     <header className="bg-white/80 backdrop-blur-sm shadow-sm sticky top-0 z-50">
@@ -28,9 +31,19 @@ export default function Header() {
         
         <nav className="hidden md:flex gap-8">
           {navLinks.map((link) => (
-            <Link key={link.label} href={link.href} className="font-semibold text-foreground/80 relative py-2 transition-colors hover:text-foreground group">
+            <Link 
+              key={link.label} 
+              href={link.href} 
+              className={cn(
+                "font-semibold text-foreground/80 relative py-2 transition-colors hover:text-foreground group",
+                pathname === link.href && "text-primary"
+              )}
+            >
               {link.label}
-              <span className="absolute bottom-1.5 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span>
+              <span className={cn(
+                "absolute bottom-1.5 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full",
+                pathname === link.href && "w-full"
+              )}></span>
             </Link>
           ))}
         </nav>
@@ -61,7 +74,15 @@ export default function Header() {
                 </div>
                 <nav className="flex flex-col gap-6">
                   {navLinks.map((link) => (
-                    <Link key={link.label} href={link.href} className="font-semibold text-lg" onClick={() => setSheetOpen(false)}>
+                    <Link 
+                      key={link.label} 
+                      href={link.href} 
+                      className={cn(
+                        "font-semibold text-lg",
+                        pathname === link.href && "text-primary"
+                      )} 
+                      onClick={() => setSheetOpen(false)}
+                    >
                       {link.label}
                     </Link>
                   ))}
