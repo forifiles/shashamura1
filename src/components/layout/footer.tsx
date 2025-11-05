@@ -21,20 +21,15 @@ export default function Footer() {
             <h4 className="font-bold text-white mb-4">Quick Links</h4>
             <ul className="space-y-2">
               <li><Link href="/" className="hover:text-primary transition-colors">Home</Link></li>
-              <li><Link href="#" className="hover:text-primary transition-colors">Our Story</Link></li>
+              <li><Link href="/about" className="hover:text-primary transition-colors">Our Story</Link></li>
               <li><Link href="#" className="hover:text-primary transition-colors">Blog / Resources</Link></li>
               <li><Link href="/signup" className="hover:text-primary transition-colors">Partner with Us</Link></li>
             </ul>
           </div>
-          <div className="footer-col">
-            <h4 className="font-bold text-white mb-4">Contact Farmers</h4>
+          <div className="footer-col col-span-2 md:col-span-1">
+            <h4 className="font-bold text-white mb-4">Contact Us</h4>
             <p className="flex items-center gap-2 mb-2"><Phone size={16} /> +234 XXX XXX XXXX</p>
-            <p className="flex items-center gap-2"><Mail size={16} /> farmers@shashamura.com</p>
-          </div>
-          <div className="footer-col">
-            <h4 className="font-bold text-white mb-4">Contact Buyers</h4>
-            <p className="flex items-center gap-2 mb-2"><Phone size={16} /> +234 XXX XXX XXXX</p>
-            <p className="flex items-center gap-2"><Mail size={16} /> sales@shashamura.com</p>
+            <p className="flex items-center gap-2"><Mail size={16} /> info@shashamura.com</p>
           </div>
         </div>
         <div className="mt-8 pt-6 border-t border-gray-700 text-center text-sm">
