@@ -27,6 +27,8 @@ const products = PlaceHolderImages.filter(p => [
     'millet', 'hibiscus', 'peppers', 'tomatoes', 'packaged-spices'
 ].includes(p.id));
 
+const warehouseImage = PlaceHolderImages.find(p => p.id === 'warehouse-sorting');
+
 
 export default function BuyersPage() {
   return (
@@ -140,14 +142,14 @@ export default function BuyersPage() {
                         </div>
                     </div>
                     <div className="rounded-lg overflow-hidden shadow-xl aspect-square">
-                         <Image
-                            src="https://images.unsplash.com/photo-1580655651130-186383685c10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3YXJlaG91c2UlMjBzb3J0aW5nJTIwYWdyaWN1bHR1cmV8ZW58MHx8fHwxNzYzMjcwMzM4fDA&ixlib=rb-4.1.0&q=80&w=1080"
-                            alt="Workers sorting produce in a clean warehouse"
-                            data-ai-hint="warehouse sorting agriculture"
+                         {warehouseImage && <Image
+                            src={warehouseImage.imageUrl}
+                            alt={warehouseImage.description}
+                            data-ai-hint={warehouseImage.imageHint}
                             width={600}
                             height={600}
                             className="w-full h-full object-cover"
-                        />
+                        />}
                     </div>
                 </div>
             </div>

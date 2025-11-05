@@ -83,6 +83,12 @@
       "description": "Fori Joseph",
       "imageUrl": "https://images.unsplash.com/photo-1715423058726-ddea1ec51b66?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWxlJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYyMjU4OTQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "male portrait"
+    },
+    {
+      "id": "warehouse-sorting",
+      "description": "Workers sorting produce in a clean warehouse",
+      "imageUrl": "https://images.unsplash.com/photo-1739204618173-3e89def7140f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3YXJlaG91c2UlMjBzb3J0aW5nfGVufDB8fHx8MTc2MjMzNDQ3N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "warehouse sorting"
     }
   ]
 }
