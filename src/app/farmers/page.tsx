@@ -4,6 +4,7 @@ import { CheckCircle, BarChart, Package, Warehouse, Handshake, TrendingUp, BookO
 import Link from "next/link";
 import Header from "@/components/layout/header";
 import Footer from "@/components/layout/footer";
+import { PartnershipDialog } from "@/components/partnership-dialog";
 
 const challenges = [
   { text: "Price Volatility", icon: <BarChart className="h-6 w-6 text-destructive" /> },
@@ -115,9 +116,10 @@ export default function FarmersPage() {
                 <p className="mt-4 text-lg text-muted-foreground max-w-3xl mx-auto">
                     Join a network of successful farmers who are building a more prosperous future for themselves and their communities.
                 </p>
-                <Button size="lg" asChild className="mt-8">
-                    <Link href="/signup">Partner with Us</Link>
-                </Button>
+                <PartnershipDialog 
+                  partnerType="farmer"
+                  trigger={<Button size="lg" className="mt-8">Partner with Us</Button>}
+                />
             </div>
         </section>
       </main>

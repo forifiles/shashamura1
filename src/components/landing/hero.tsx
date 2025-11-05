@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { PartnershipDialog } from "../partnership-dialog";
 
 export default function Hero() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero-image');
@@ -16,12 +17,14 @@ export default function Hero() {
           We partner with farmers to eliminate post-harvest loss, guarantee fair offtake, and stabilize market prices for a more prosperous agricultural community.
         </p>
         <div className="mt-8 flex flex-col sm:flex-row justify-center gap-4">
-          <Button size="lg" asChild>
-            <Link href="/signup">Become a Partner Farmer</Link>
-          </Button>
-          <Button size="lg" variant="outline" asChild>
-            <Link href="/signup">Become a Buyer</Link>
-          </Button>
+          <PartnershipDialog 
+            partnerType="farmer"
+            trigger={<Button size="lg">Become a Partner Farmer</Button>}
+          />
+          <PartnershipDialog 
+            partnerType="buyer"
+            trigger={<Button size="lg" variant="outline">Become a Buyer</Button>}
+          />
         </div>
         <div className="mt-12 rounded-lg overflow-hidden shadow-xl aspect-video max-w-6xl mx-auto">
           {heroImage && (

@@ -6,6 +6,7 @@ import Header from "@/components/layout/header";
 import Footer from "@/components/layout/footer";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { PartnershipDialog } from "@/components/partnership-dialog";
 
 const teamMembers = PlaceHolderImages.filter(p => [
     'team-member-toro', 'team-member-nanfa', 'team-member-fori'
@@ -111,9 +112,10 @@ export default function AboutPage() {
                 <p className="mt-4 text-lg text-muted-foreground max-w-3xl mx-auto">
                     Become a part of a movement that empowers farmers, delivers quality to buyers, and builds stronger communities.
                 </p>
-                <Button size="lg" asChild className="mt-8">
-                    <Link href="/signup">Partner with Us</Link>
-                </Button>
+                <PartnershipDialog 
+                  partnerType="farmer"
+                  trigger={<Button size="lg" className="mt-8">Partner with Us</Button>}
+                />
             </div>
         </section>
 

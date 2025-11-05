@@ -7,6 +7,7 @@ import { Menu, Leaf } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
+import { PartnershipDialog } from "../partnership-dialog";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -49,9 +50,10 @@ export default function Header() {
         </nav>
 
         <div className="hidden md:flex items-center gap-2">
-          <Button asChild>
-            <Link href="/signup">Partner with Us</Link>
-          </Button>
+          <PartnershipDialog 
+            partnerType="farmer"
+            trigger={<Button>Partner with Us</Button>}
+          />
         </div>
 
         <div className="md:hidden">
@@ -86,9 +88,10 @@ export default function Header() {
                    <Link href="#" className="font-semibold text-lg" onClick={() => setSheetOpen(false)}>Contact</Link>
                 </nav>
                 <div className="mt-8 pt-6 border-t border-border flex flex-col gap-4">
-                  <Button asChild>
-                    <Link href="/signup" onClick={() => setSheetOpen(false)}>Partner with Us</Link>
-                  </Button>
+                  <PartnershipDialog 
+                    partnerType="farmer"
+                    trigger={<Button>Partner with Us</Button>}
+                  />
                 </div>
               </div>
             </SheetContent>

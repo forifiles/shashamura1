@@ -6,6 +6,7 @@ import Header from "@/components/layout/header";
 import Footer from "@/components/layout/footer";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { PartnershipDialog } from "@/components/partnership-dialog";
 
 const problems = [
   { text: "Inconsistent supply", icon: <TrendingDown className="h-6 w-6 text-destructive" /> },
@@ -159,9 +160,10 @@ export default function BuyersPage() {
                     Contact us today for a reliable supply of high-quality produce.
                 </p>
                 <div className="mt-8 flex flex-col sm:flex-row justify-center gap-4">
-                    <Button size="lg" asChild>
-                        <Link href="#">Request a Quote</Link>
-                    </Button>
+                    <PartnershipDialog 
+                      partnerType="buyer"
+                      trigger={<Button size="lg">Request a Quote</Button>}
+                    />
                     <Button size="lg" variant="outline" asChild>
                         <Link href="#products">View Our Product List</Link>
                     </Button>
